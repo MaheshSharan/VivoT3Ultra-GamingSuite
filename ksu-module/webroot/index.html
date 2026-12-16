@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T3 Ultra Gaming Suite</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>T3 Ultra Gaming Suite</h1>
+        <p class="subtitle">PD2362F_EX • Unified Control Center</p>
+      </div>
+      <div id="status-badge" class="badge"><span id="badge-text">Checking</span></div>
+    </header>
+
+    <section class="card">
+      <div class="status-row">
+        <span class="label">Performance Profile</span>
+        <span id="perf-val" class="value">--</span>
+      </div>
+      <div class="status-row">
+        <span class="label">Thermal &amp; Touch</span>
+        <span id="thermal-val" class="value">--</span>
+      </div>
+      <div class="status-row">
+        <span class="label">GPU / DRAM</span>
+        <span class="value">OPP 4 (1000/981) • 6.4 Gbps</span>
+      </div>
+    </section>
+
+    <div class="button-stack">
+      <button id="btn-all" class="btn btn-primary" type="button"><span>Apply Full Suite</span></button>
+      <button id="btn-perf" class="btn btn-secondary" type="button"><span>Performance Only</span></button>
+      <button id="btn-thermal" class="btn btn-secondary" type="button"><span>Thermal &amp; Touch Only</span></button>
+      <button id="btn-reset" class="btn btn-secondary" type="button"><span>Reset All to Stock</span></button>
+    </div>
+
+    <section id="log-panel" class="card log-card hidden">
+      <pre id="log-stream"></pre>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"><span id="toast-message"></span></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

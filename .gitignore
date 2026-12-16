@@ -1,0 +1,7 @@
+*.idsig
+*.keystore
+.boost_state
+.state_perf
+.state_thermal
+build/
+.DS_Store

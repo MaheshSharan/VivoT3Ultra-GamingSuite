@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SCNTABLE>
+    <scenario powerhint="MTKPOWER_HINT_ACT_SWITCH">
+        <!--data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1500000"></data>-->
+        <!--data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>-->
+        <!--data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>-->
+        <!--data cmd="PERF_RES_FPS_FPSGO_THRM_ENABLE" param1="0"></data>-->
+        <!--data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>-->
+        <!--data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="70"></data>-->
+        <!--data cmd="PERF_RES_POWER_HINT_EXT_HINT" param1="30"></data>-->
+        <!--data cmd="PERF_RES_POWER_HINT_EXT_HINT_HOLD_TIME" param1="300"></data>-->
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_PACK_SWITCH">
+        <!--data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1500000"></data>-->
+        <!--data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>-->
+        <!--data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>-->
+        <!--data cmd="PERF_RES_FPS_FPSGO_THRM_ENABLE" param1="0"></data>-->
+        <!--data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>-->
+        <!--data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="70"></data>-->
+        <!--data cmd="PERF_RES_POWER_HINT_HOLD_TIME" param1="300"></data>-->
+        <!--data cmd="PERF_RES_POWER_HINT_EXT_HINT" param1="30"></data>-->
+        <!--data cmd="PERF_RES_POWER_HINT_EXT_HINT_HOLD_TIME" param1="1000"></data>-->
+    </scenario>
+    <scenario powerhint="LAUNCH">
+        <!--data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1200000"></data>-->
+        <!--data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>-->
+        <!--data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2200000"></data>-->
+        <!--data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>-->
+        <!--data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>-->
+        <!--data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="100"></data>-->
+        <!--data cmd="PERF_RES_PERF_TASK_TURBO" param1="15"></data>-->
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_EXT_LAUNCH">
+        <!--data cmd="PERF_RES_FPS_FBT_BHR_OPP" param1="31"></data>-->
+        <!--data cmd="PERF_RES_DRAM_OPP_MIN" param1="2"></data>-->
+        <!--data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="40"></data>-->
+        <!--data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>-->
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_WHITELIST_LAUNCH">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1500000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FPSGO_THRM_ENABLE" param1="0"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="100"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_WHITELIST_ACT_SWITCH">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1500000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FPSGO_THRM_ENABLE" param1="0"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="70"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_PROCESS_CREATE">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1500000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FPSGO_THRM_ENABLE" param1="0"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="70"></data>
+        <data cmd="PERF_RES_POWER_HINT_HOLD_TIME" param1="3000"></data>
+        <data cmd="PERF_RES_POWER_HINT_EXT_HINT" param1="30"></data>
+        <data cmd="PERF_RES_POWER_HINT_EXT_HINT_HOLD_TIME" param1="10000"></data>
+        <data cmd="PERF_RES_PERF_TASK_TURBO" param1="15"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_APP_ROTATE">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1500000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FPSGO_THRM_ENABLE" param1="0"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="70"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_PMS_INSTALL">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1500000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="3000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FPSGO_THRM_ENABLE" param1="0"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="70"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_FG" param1="70"></data>
+        <data cmd="PERF_RES_SCHED_PREFER_IDLE_FG" param1="1"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="2"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_APP_TOUCH">
+        <data cmd="PERF_RES_POWERHAL_TOUCH_BOOST_NOTIFY_TOUCH_EVENT" param1="1"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1100000"></data>
+        <data cmd="PERF_RES_POWERHAL_TOUCH_BOOST_DEBOOST_WHEN_RENDER" param1="0"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_EXT_TOUCH_BOOST">
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="20"></data>
+        <data cmd="PERF_RES_SCHED_SYSTEM_MASK" param1="0x70"></data>
+        <data cmd="PERF_RES_SCHED_PREFER_IDLE_TA" param1="1"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_AUDIO_POWER_DL">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="400000"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="1"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_AUDIO_POWER_UL">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="400000"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="1"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_AUDIO_LATENCY_UL">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="1000000"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="1"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_AUDIO_DISABLE_WIFI_POWER_SAVE">
+        <data cmd="PERF_RES_NET_WIFI_CAM" param1="1"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="1"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_MULTI_DISPLAY_WITH_GPU_FPS_60">
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_MULTI_DISPLAY_WITH_GPU_FPS_90">
+        <data cmd="PERF_RES_FPS_FBT_BHR_OPP" param1="31"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_MULTI_DISPLAY_WITH_GPU_FPS_120">
+        <data cmd="PERF_RES_FPS_FBT_BHR_OPP" param1="31"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_UX_MOVE_SCROLLING">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="600000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="2400000"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="25"></data>
+    </scenario>
+    <scenario powerhint="GAME_LOADING">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2850000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="3050000"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="100"></data>
+        <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_UX_SCROLLING">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="1000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="1108000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_0" param1="2000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_1" param1="3000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MAX_CLUSTER_2" param1="3000000"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="30"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_GAME_MODE">
+        <data cmd="PERF_RES_FPS_FPSGO_CONTROL_BY_PID" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FSTBV2_ENABLE_BY_PID" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FBT_RESCUE_SECOND_ENABLE_BY_PID" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FBT_FILTER_FRAME_ENABLE_BY_PID" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FBT_SEPARATE_AA_BY_PID" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FBT_BOOST_AFFINITY_BY_PID" param1="2"></data>
+        <data cmd="PERF_RES_FPS_FBT_BOOST_LR_BY_PID" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FBT_LIMIT_UCLAMP_M_BY_PID" param1="100"></data>
+        <data cmd="PERF_RES_FPS_FBT_LIMIT_RUCLAMP_M_BY_PID" param1="100"></data>
+        <data cmd="PERF_RES_FPS_FBT_LIMIT_UCLAMP_BY_PID" param1="100"></data>
+        <data cmd="PERF_RES_FPS_FBT_LIMIT_RUCLAMP_BY_PID" param1="100"></data>
+        <data cmd="PERF_RES_FPS_FPSGO_SPID" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FBT_QR_T2WNT_Y_N" param1="20"></data>
+        <data cmd="PERF_RES_FPS_FBT_GCC_DOWN_STEP" param1="2"></data>
+        <data cmd="PERF_RES_FPS_FBT_GCC_UP_QUOTA_PCT" param1="50"></data>
+        <data cmd="PERF_RES_FPS_FPSGO_EMA2_ENABLE" param1="1"></data>
+        <data cmd="PERF_RES_NET_BT_AUDIO_LOW_LATENCY" param1="1"></data>
+        <data cmd="PERF_RES_POWERHAL_TOUCH_BOOST_DEBOOST_WHEN_RENDER" param1="1"></data>
+        <data cmd="PERF_RES_POWERHAL_TOUCH_BOOST_CLUSTER_0_OPP" param1="4"></data>
+        <data cmd="PERF_RES_POWERHAL_TOUCH_BOOST_CLUSTER_1_OPP" param1="8"></data>
+        <data cmd="PERF_RES_POWERHAL_TOUCH_BOOST_ACTIVE_TIME" param1="100"></data>
+        <data cmd="PERF_RES_FPS_FBT_GCC_DEQ_BOUND_THRS" param1="200"></data>
+        <data cmd="PERF_RES_FPS_FBT_GCC_ENQ_BOUND_THRS" param1="200"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_VIDEO_MODE">
+        <data cmd="PERF_RES_FPS_FPSGO_CONTROL_BY_PID" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FPSGO_CONTROL_HWUI" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FBT_RESCUE_SECOND_ENABLE_BY_PID" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_PREFER_IDLE_TA" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_SYSTEM_MASK" param1="0x7f"></data>
+    </scenario>
+    <scenario powerhint="MTKPOWER_HINT_UX_SCROLLING_COMMON">
+        <data cmd="PERF_RES_SCHED_SYSTEM_MASK" param1="0x70"></data>
+        <data cmd="PERF_RES_SCHED_PREFER_IDLE_TA" param1="1"></data>
+    </scenario>
+
+	<!-- vivo app lauch boost -->
+    <!-- performance app cold launch -->
+    <scenario powerhint="1150">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="2000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2200000"></data>
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="7"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="100"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_FG" param1="50"></data>
+        <data cmd="PERF_RES_SCHED_PREFER_IDLE_FG" param1="1"></data>
+        <data cmd="PERF_RES_PERF_TASK_TURBO" param1="15"></data>
+        <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FPSGO_THRM_ENABLE" param1="0"></data>
+        <data cmd="PERF_RES_POWER_HINT_HOLD_TIME" param1="6000"></data>
+        <data cmd="PERF_RES_CPUCORE_MIN_CLUSTER_0" param1="4"></data>
+        <data cmd="PERF_RES_CPUCORE_MIN_CLUSTER_1" param1="3"></data>
+        <data cmd="PERF_RES_CPUCORE_MIN_CLUSTER_2" param1="1"></data>
+        <data cmd="PERF_RES_POWER_HINT_EXT_HINT" param1="30"></data>
+        <data cmd="PERF_RES_POWER_HINT_EXT_HINT_HOLD_TIME" param1="35000"></data>
+    </scenario>
+    <scenario powerhint="1152">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2200000"></data>
+    </scenario>
+    <scenario powerhint="1153">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2200000"></data>
+    </scenario>
+    <!-- vivo Scroll boost  boost -->
+    <!-- Vertical Scroll boost -->
+    <scenario powerhint="1155">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="1000000"></data>
+        <data cmd="PERF_RES_FPS_FBT_BHR_OPP" param1="31"></data>
+    </scenario>
+    <scenario powerhint="1157">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="1000000"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="30"></data>
+        <data cmd="PERF_RES_SCHED_PREFER_IDLE_TA" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FBT_BHR_OPP" param1="31"></data>
+        <data cmd="PERF_RES_SCHED_UTIL_UP_RATE_LIMIT_US_CLUSTER_0" param1="0"></data>
+        <data cmd="PERF_RES_SCHED_UTIL_UP_RATE_LIMIT_US_CLUSTER_1" param1="0"></data>
+        <data cmd="PERF_RES_SCHED_UTIL_UP_RATE_LIMIT_US_CLUSTER_2" param1="0"></data>
+    </scenario>
+    <!-- vivo animation boost -->
+    <scenario powerhint="1158">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+    </scenario>
+    <scenario powerhint="1159">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="1000000"></data>
+    </scenario>
+    <!-- performance slide up about -->
+    <scenario powerhint="1160">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="2000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2200000"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="100"></data>
+        <data cmd="PERF_RES_PERF_TASK_TURBO" param1="15"></data>
+        <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FPSGO_THRM_ENABLE" param1="0"></data>
+        <data cmd="PERF_RES_CPUCORE_MIN_CLUSTER_0" param1="4"></data>
+        <data cmd="PERF_RES_CPUCORE_MIN_CLUSTER_1" param1="3"></data>
+        <data cmd="PERF_RES_CPUCORE_MIN_CLUSTER_2" param1="1"></data>
+        <data cmd="PERF_RES_POWER_HINT_EXT_HINT" param1="30"></data>
+        <data cmd="PERF_RES_POWER_HINT_EXT_HINT_HOLD_TIME" param1="2000"></data>
+        <data cmd="PERF_RES_GPU_FREQ_MIN" param1="0"></data>
+    </scenario>
+    <!-- performance app package switch -->
+    <scenario powerhint="1161">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2200000"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="100"></data>
+        <data cmd="PERF_RES_POWER_HINT_EXT_HINT" param1="30"></data>
+        <data cmd="PERF_RES_FPS_FBT_BHR_OPP" param1="15"></data>
+        <data cmd="PERF_RES_PERF_TASK_TURBO" param1="15"></data>
+        <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_CACHE_PART_CTRL" param1="1"></data>
+        <data cmd="PERF_RES_CPUCORE_MIN_CLUSTER_0" param1="4"></data>
+        <data cmd="PERF_RES_CPUCORE_MIN_CLUSTER_1" param1="3"></data>
+        <data cmd="PERF_RES_CPUCORE_MIN_CLUSTER_2" param1="1"></data>
+        <data cmd="PERF_RES_POWER_HINT_EXT_HINT_HOLD_TIME" param1="2000"></data>
+        <data cmd="PERF_RES_GPU_FREQ_MIN" param1="0"></data>
+        <data cmd="PERF_RES_POWER_HINT_HOLD_TIME" param1="300"></data>
+    </scenario>
+    <!-- performance app activity switch -->
+    <scenario powerhint="1162">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2200000"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+        <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="100"></data>
+        <data cmd="PERF_RES_POWER_HINT_EXT_HINT" param1="30"></data>
+        <data cmd="PERF_RES_PERF_TASK_TURBO" param1="15"></data>
+        <data cmd="PERF_RES_SCHED_CACHE_PART_CTRL" param1="1"></data>
+        <data cmd="PERF_RES_POWER_HINT_EXT_HINT_HOLD_TIME" param1="2000"></data>
+    </scenario>
+    <scenario powerhint="1163">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2200000"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="100"></data>
+        <data cmd="PERF_RES_POWER_HINT_EXT_HINT" param1="30"></data>
+        <data cmd="PERF_RES_PERF_TASK_TURBO" param1="15"></data>
+        <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_CACHE_PART_CTRL" param1="1"></data>
+        <data cmd="PERF_RES_POWER_HINT_EXT_HINT_HOLD_TIME" param1="2000"></data>
+        <data cmd="PERF_RES_GPU_FREQ_MIN" param1="0"></data>
+    </scenario>
+	   <!-- performance Ticket Snatching -->
+    <scenario powerhint="1175">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="3000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2200000"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="100"></data>
+        <data cmd="PERF_RES_POWER_HINT_EXT_HINT" param1="30"></data>
+        <data cmd="PERF_RES_FPS_FBT_BHR_OPP" param1="15"></data>
+        <data cmd="PERF_RES_PERF_TASK_TURBO" param1="15"></data>
+        <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_CACHE_PART_CTRL" param1="1"></data>
+        <data cmd="PERF_RES_CPUCORE_MIN_CLUSTER_0" param1="4"></data>
+        <data cmd="PERF_RES_CPUCORE_MIN_CLUSTER_1" param1="3"></data>
+        <data cmd="PERF_RES_CPUCORE_MIN_CLUSTER_2" param1="1"></data>
+        <data cmd="PERF_RES_POWER_HINT_EXT_HINT_HOLD_TIME" param1="2000"></data>
+    </scenario>
+    <!-- touch boost -->
+    <scenario powerhint="1164">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2200000"></data>
+    </scenario>
+    <scenario powerhint="1165">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+    </scenario>
+    <scenario powerhint="1166">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+    </scenario>
+    <scenario powerhint="1167">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+    </scenario>
+    <scenario powerhint="1168">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+    </scenario>
+    <scenario powerhint="1167">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+    </scenario>
+    <scenario powerhint="1170">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2200000"></data>
+    </scenario>
+    <scenario powerhint="1171">
+        <data cmd="PERF_RES_POWERHAL_TOUCH_BOOST_CLUSTER_0_OPP" param1="6"></data>
+        <data cmd="PERF_RES_POWERHAL_TOUCH_BOOST_CLUSTER_1_OPP" param1="19"></data>
+        <data cmd="PERF_RES_POWERHAL_TOUCH_BOOST_NOTIFY_TOUCH_EVENT" param1="1"></data>
+        <data cmd="PERF_RES_POWERHAL_TOUCH_BOOST_DEBOOST_WHEN_RENDER" param1="0"></data>
+    </scenario>
+    <!-- mtpboost -->
+    <scenario powerhint="1172">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2850000"></data>
+    </scenario>
+    <!-- drag boost -->
+    <scenario powerhint="1173">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="1000000"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="30"></data>
+        <data cmd="PERF_RES_SCHED_PREFER_IDLE_TA" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UTIL_UP_RATE_LIMIT_US_CLUSTER_0" param1="0"></data>
+        <data cmd="PERF_RES_SCHED_UTIL_UP_RATE_LIMIT_US_CLUSTER_1" param1="0"></data>
+        <data cmd="PERF_RES_SCHED_UTIL_UP_RATE_LIMIT_US_CLUSTER_2" param1="0"></data>
+    </scenario>
+    <!-- packageInstall boost -->
+    <scenario powerhint="1176">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="2000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="3000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_2" param1="2400000"></data>
+        <data cmd="PERF_RES_CPUCORE_PERF_MODE" param1="1"></data>
+        <data cmd="PERF_RES_FPS_FPSGO_THRM_ENABLE" param1="0"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="100"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_FG" param1="100"></data>
+        <data cmd="PERF_RES_SCHED_PREFER_IDLE_FG" param1="1"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="2"></data>
+    </scenario>
+    <!-- Rotation latency boost -->
+    <scenario powerhint="1178">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1800000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="2850000"></data>
+        <data cmd="PERF_RES_DRAM_OPP_MIN" param1="1"></data>
+        <data cmd="PERF_RES_SCHED_UCLAMP_MIN_TA" param1="100"></data>
+        <data cmd="PERF_RES_SCHED_BOOST" param1="1"></data>
+    </scenario>
+    <!-- animation boost -->
+    <scenario powerhint="1179">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_0" param1="1000000"></data>
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="1000000"></data>
+    </scenario>
+    <!--  Horizontal Scroll boost -->
+    <scenario powerhint="1180">
+        <data cmd="PERF_RES_CPUFREQ_MIN_CLUSTER_1" param1="1000000"></data>
+    </scenario>
+    <!--  monter mode  boost -->
+    <scenario powerhint="2000">
+        <data cmd="PERF_RES_FPS_FBT_BHR_OPP" param1="2"></data>
+        <data cmd="PERF_RES_SCHED_PLUS_UP_THROTTLE_NS" param1="0"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="2"></data>
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="10"></data>
+    </scenario>
+    <!--  bench mark mode  boost -->
+    <scenario powerhint="2001">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="18"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="1"></data>
+    </scenario>
+    <!--  superperformance mode boost -->
+    <scenario powerhint="2002">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="11"></data>
+        <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="50000"></data>
+        <data cmd="PERF_RES_FPS_FBT_GCC_FPS_MARGIN" param1="100"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="2"></data>
+    </scenario>
+    <!--  perf mode  boost -->
+    <scenario powerhint="2003">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="0"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="2"></data>
+    </scenario>
+    <!--  yuanshen perf mode  boost -->
+    <scenario powerhint="2004">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="5"></data>
+        <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="45000"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="2"></data>
+    </scenario>
+    <!--  yuanshen monster mode  boost -->
+    <scenario powerhint="2005">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="5"></data>
+        <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="48000"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="2"></data>
+    </scenario>
+	<!--  PD2302 SGame balanced mode & monster mode thermal policy -->
+    <scenario powerhint="2006">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
+    </scenario>
+    <scenario powerhint="2007">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="13"></data>
+    </scenario>
+    <!--  xingqiongtiedao perf mode  boost -->
+    <scenario powerhint="2008">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="14"></data>
+        <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43000"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="2"></data>
+    </scenario>
+    <!--  xingqiongtiedao monster mode  boost -->
+    <scenario powerhint="2009">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="14"></data>
+        <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="48000"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="2"></data>
+    </scenario>
+
+    <!--PD2344 Game thermal policy  begin -->
+    <!--  yuanshen perf mode  boost -->
+    <scenario powerhint="2010">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="5"></data>
+        <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43000"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="2"></data>
+    </scenario>
+    <!--  yuanshen monster mode  boost -->
+    <scenario powerhint="2011">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="5"></data>
+        <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="46500"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="2"></data>
+    </scenario>
+    <!--  xingqiongtiedao perf mode  boost -->
+    <scenario powerhint="2012">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="14"></data>
+        <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="40000"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="2"></data>
+    </scenario>
+    <!--  xingqiongtiedao monster mode  boost -->
+    <scenario powerhint="2013">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="14"></data>
+        <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="45500"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="2"></data>
+    </scenario>
+    <scenario powerhint="2014">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
+    </scenario>
+    <scenario powerhint="2015">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="11"></data>
+    </scenario>
+    <!--PD2344 Game thermal policy  end -->
+    <!--  ccc mode  boost -->
+    <scenario powerhint="2016">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="13"></data>
+        <data cmd="PERF_RES_POWERHAL_SCREEN_OFF_STATE" param1="2"></data>
+    </scenario>
+    <scenario powerhint="2180">
+        <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+    </scenario>
+</SCNTABLE>

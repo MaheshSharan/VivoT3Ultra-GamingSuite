@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<group __id__="com.ueppp.graphic.dpi.GfxDDC">
+    <group __id__="model_dpi">
+        <!-- ddc_enable：DDC功能使能状态  support_15k：是否支持1.5K  aisr_enable：aisr是否使能
+            switch_off：帧率优先开关的状态是否开启  min_switch_off_pd：帧率优先开关默认关闭开始项目，大于此项目默认关闭状态
+            smart_ppi：智能分辨率开关是否开启 dpd_enable：平板项目策略是否使能-->
+        <!--    所有特殊配置列表
+        <elem __name__="default_ddc" ddc_enable="1" game_auto_dpi="" support_15k="0" aisr_enable="0"
+            switch_off="0" min_switch_off_pd="2300" smart_ppi="0" dpd_enable = "0"/>
+         -->
+        <elem __name__="default_ddc" dpd_enable = "0"/>
+
+        <!--   帧率优先列表不显示应用配置     -->
+        <set __name__="dpi_err">
+            com.rstgames.durak;com.roblox.client;com.wepie.snake;com.outfit7.mytalkingtom;com.ustwo.monumentvalleyzz;
+            com.sega.PuyoQuest;com.vivo.minigamecenter;com.vivo.casualgamecenter;sg.bigo.ludolegend;com.kiloo.subwaysurf;
+            com.tencent.KiHan;com.tencent.msgame;com.tencent.tmgp.qqx5;com.tencent.feiji;com.global.ztmslgtw;
+            com.tencent.mf.uam;com.netease.pes;com.tencent.qqgame.xq;com.jpcxc.xqwdroid;com.boxiang.friend.shmj;
+            net.peakgames.ginrummyplus;cn.jj;com.timuzgames.savethefish;com.netease.stzb;com.supercell.boombeach;
+            com.supercell.clashofclans;com.hypergryph.arknights;com.aligames.sgzzlb;com.ea.simcitymobile;com.ali.croak;
+            com.popcap.pvz2cthdbbg;com.tencent.Qfarm;com.linecorp.LGFARM;com.yaowan.dfh3;com.tencent.tmgp.dfh3;
+            com.blizzard.wtcg.hearthstone;com.netease.g67;com.blizzard.diablo.immortal;com.xyjx.hardtime;com.netease.dhxy;
+            com.netease.my;com.netease.xy3d;com.netease.onmyoji;com.netease.frxy;com.netease.dwrg5;
+            com.tencent.lolm;com.netease.pm02.nearme;com.tencent.iglite;com.pearlabyss.blackdesertm.gl;com.netease.dwrg;
+            com.tongzhuo.tongzhuogame;com.zengame.waddz.p365you;com.fungames.sniper3d;com.nianticlabs.pokemongo;com.magics.gp;
+            com.netease.party;me.pou.app;com.mobile.legends;com.dts.freefireth;com.tencent.ig;com.netease.mc;com.netease.moba;
+            com.netease.mrzh;com.netease.stzb.netease;com.netease.dtws;com.netease.wyclx;com.tencent.tmgp.hjol;com.tencent.tmgp.wuxia;
+            com.netease.sky;com.t2ksports.nba2k20and;com.youzu.bs;com.nbaimd.gametime.nba2011; com.netmarbleus.showtime;
+            com.bilibili.blhx;com.sgs.antiterrorism.counterattack.commandomissiongame;com.gbits.atm;com.x10host.pathos;
+            com.sy.ydcs;com.m37.dldl;com.lilithgames.afk;com.pandadastudio.ninjamustdie3;com.DreamGames.WuXiaX;
+            com.miHoYo.ys;com.miHoYo.Yuanshen;com.jzyx.dyqlb;com.yyzy;com.tencent.tmgp.wali.jianxiashijie3D;com.seasun.jxsj;
+            com.seasun.jxsj2;com.mewe.wolf;com.next.netcraft;com.cl.niubi;com.hcg.cok;org.yjmobile.zmxy;
+            com.lxt.qitang;com.tencent.tmgp.wec;com.cmge.pwrd.yttlj.android;com.siva.project.x2;com.dianhun.m3g;
+            com.brakefield.painter;com.hermes.h1game;com.tencent.tmgp.tstl;com.gamebox.kingHD;ninja.creed.sniper.real3d.action.free.android;
+            com.heyyogame.gd;com.netease.zjz;jp.garud.ssimulator;com.netease.h48;com.pokercity.ddz;com.yalla.yallagames;
+            com.netease.g18;com.netease.lrs;com.duolingo;
+        </set>
+
+    </group>
+
+    <group __id__="dpi_aware_pkg">
+        <!--
+        <set __name__="320:480">
+            com.tencent.tmgp.djsy;
+            com.tencent.jkchess;
+            com.miHoYo.bh3.vivo;
+           com.tencent.letsgo;
+       </set>
+       -->
+    </group>
+    <group __id__="special_aware_pkg">
+        <!--
+        <set __name__="special_aware_pkg">
+            com.antutu.benchmark.full;
+        </set>
+        -->
+    </group>
+</group>
