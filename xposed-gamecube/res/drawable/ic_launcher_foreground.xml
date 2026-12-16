@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer cube hexagon -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#4ADE80"
+        android:strokeWidth="3.2"
+        android:strokeLineJoin="round"
+        android:pathData="M54,28L76.5,41V67L54,80L31.5,67V41Z" />
+    <!-- Inner cube edges -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#22C55E"
+        android:strokeAlpha="0.5"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M31.5,41L54,54L76.5,41M54,54V80" />
+    <!-- Center bolt -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56.2,37L44.5,55.5H53.2L51.2,70.5L63.5,51.5H54.6Z" />
+</vector>

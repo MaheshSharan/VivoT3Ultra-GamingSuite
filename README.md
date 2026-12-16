@@ -1,6 +1,9 @@
-# Vivo T3 Ultra Gaming Suite (`PD2362F_EX`)
+# VivoT3Ultra-GamingSuite (`PD2362F_EX`)
 
-Centralized, modular monorepo unifying Performance tuning, Thermal & Touch Boost, and GameCube UI Unlocker into **one single flashable KernelSU module** (`dist/T3_Ultra_Gaming_Suite.zip`) with full atomic stock revert and clean uninstall.
+All-in-one KernelSU and Vector Xposed gaming suite for the Vivo T3 Ultra (PD2362F_EX) that unlocks hidden GameCube side-panel features—Monster/Monster+ Mode, all 13 Voice Changer effects, Super Gyro, Touch Rate, Custom Game Sound Effects, and 120Hz BGMI—without ever touching game files or memory, while pushing system performance beyond stock limits through patched PowerHAL/thermal configs, locked 1.80/2.90/3.00 GHz CPU clusters, GPU OPP 4 (1000 MHz Top / 981 MHz Stack) with all 11/11 shader cores, 6.4 Gbps DRAM, `teo` cpuidle, scheduler/UFS/VM tuning, and dedicated CPU pinning for GPU, Display, and Touch SPI3 IRQs, all with instant one-tap stock reset and clean uninstall support.
+
+> [!IMPORTANT]
+> This is an experimental suite created via AI-assisted reverse engineering on my personal PD2362F_EX to locate and patch OEM nerfs; use it strictly at your own risk, as I am not responsible for any hardware, software, or account issues.
 
 ## Architecture
 - **`core/`** — Single source of truth shared by KernelSU, WebUI, and PC ADB scripts:

@@ -2,21 +2,24 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>T3 Ultra Gaming Suite</title>
   <link rel="stylesheet" href="app.css" />
 </head>
 <body>
   <main class="container">
     <header class="header">
-      <div>
-        <h1>T3 Ultra Gaming Suite</h1>
-        <p class="subtitle">PD2362F_EX • Unified Control Center</p>
+      <div class="header-text">
+        <h1 class="title">T3 Ultra Gaming Suite</h1>
+        <p class="subtitle">PD2362F_EX • System Control</p>
       </div>
-      <div id="status-badge" class="badge"><span id="badge-text">Checking</span></div>
+      <div id="status-badge" class="badge" aria-live="polite">
+        <span class="badge-dot" aria-hidden="true"></span>
+        <span id="badge-text">Checking</span>
+      </div>
     </header>
 
-    <section class="card">
+    <section class="card" aria-label="Live System Telemetry">
       <div class="status-row">
         <span class="label">Performance Profile</span>
         <span id="perf-val" class="value">--</span>
@@ -27,23 +30,35 @@
       </div>
       <div class="status-row">
         <span class="label">GPU / DRAM</span>
-        <span class="value">OPP 4 (1000/981) • 6.4 Gbps</span>
+        <span id="hw-val" class="value">--</span>
+      </div>
+      <div class="status-row">
+        <span class="label">CPU Idle / Display</span>
+        <span id="sys-val" class="value">--</span>
       </div>
     </section>
 
-    <div class="button-stack">
-      <button id="btn-all" class="btn btn-primary" type="button"><span>Apply Full Suite</span></button>
-      <button id="btn-perf" class="btn btn-secondary" type="button"><span>Performance Only</span></button>
-      <button id="btn-thermal" class="btn btn-secondary" type="button"><span>Thermal &amp; Touch Only</span></button>
-      <button id="btn-reset" class="btn btn-secondary" type="button"><span>Reset All to Stock</span></button>
-    </div>
+    <section class="button-stack" aria-label="Profile Actions">
+      <button id="btn-all" class="btn btn-primary" type="button">
+        <span class="btn-label">Apply Full Suite</span>
+      </button>
+      <button id="btn-perf" class="btn btn-secondary" type="button">
+        <span class="btn-label">Performance Only</span>
+      </button>
+      <button id="btn-thermal" class="btn btn-secondary" type="button">
+        <span class="btn-label">Thermal &amp; Touch Only</span>
+      </button>
+      <button id="btn-reset" class="btn btn-danger" type="button">
+        <span class="btn-label">Reset All to Stock</span>
+      </button>
+    </section>
 
-    <section id="log-panel" class="card log-card hidden">
-      <pre id="log-stream"></pre>
+    <section id="log-panel" class="log-panel hidden" aria-label="Command Output">
+      <div class="log-header">Live Output</div>
+      <pre id="log-stream" class="log-stream"></pre>
     </section>
   </main>
 
-  <div id="toast" class="toast"><span id="toast-message"></span></div>
   <script type="module" src="app.js"></script>
 </body>
 </html>
