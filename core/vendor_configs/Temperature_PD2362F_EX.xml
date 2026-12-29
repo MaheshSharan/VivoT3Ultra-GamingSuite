@@ -24,6 +24,7 @@
         temp_broadcast_camera_trigger_end="66"
         temp_to_packmode_unfreeze="42"
         temp_to_packmode_enter="40"
+        temp_to_packmode_exit="39"
         temp_car_mode_start="48"
         temp_check_safe_enter="46"
         temp_check_safe_exit="44"
@@ -116,6 +117,14 @@
             virtual_temp="virtual_shell_ntc"
             virtual_shell="58"
             ntc="61"/>
+
+        <elem __name__="temp_uclamp_npu_enter"
+            virtual_temp="ntc"
+            ntc="35"/>
+
+        <elem __name__="temp_uclamp_npu_exit"
+            virtual_temp="ntc"
+            ntc="33"/>
     </group>
 
     <group __id__="thermal_status_config">
@@ -153,6 +162,53 @@
             thermal_type="1001"
             thermal_observe="60"
             thermal_status="60"/>
+
+        <select __first_sdk__="37">
+            <elem __name__="temp_ntc_night_heat_enter_with_amb"
+                thermal_type="1001"
+                thermal_observe="120;130"
+                thermal_status="130"/>
+
+            <elem __name__="temp_ntc_night_heat_enter_no_amb"
+                thermal_type="1001"
+                thermal_observe="130;140"
+                thermal_status="140"/>
+
+            <elem __name__="temp_check_safe_enter"
+                thermal_type="1001"
+                thermal_observe="90;100"
+                thermal_status="100"/>
+
+            <elem __name__="temp_check_safe_exit"
+                thermal_type="1001"
+                thermal_observe="80;90"
+                thermal_status="80"/>
+
+            <elem __name__="temp_to_packmode_enter"
+                thermal_type="1001"
+                thermal_observe="40;60"
+                thermal_status="60"/>
+
+            <elem __name__="temp_to_packmode_exit"
+                thermal_type="1001"
+                thermal_observe="40;60"
+                thermal_status="40"/>
+
+            <elem __name__="temp_to_packmode_unfreeze"
+                thermal_type="1001"
+                thermal_observe="70;80"
+                thermal_status="70"/>
+
+            <elem __name__="temp_to_packmode_freeze"
+                thermal_type="1001"
+                thermal_observe="90;100"
+                thermal_status="100"/>
+
+            <elem __name__="temp_to_packmode_force_stop"
+                thermal_type="1001"
+                thermal_observe="100;120"
+                thermal_status="120"/>
+        </select>
     </group>
 
     <group __id__="country_region__V__IN">

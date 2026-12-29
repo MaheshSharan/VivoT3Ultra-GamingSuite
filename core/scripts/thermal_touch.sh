@@ -30,13 +30,16 @@ apply_thermal() {
     echo "[THERMAL 2/4] Setting GameCube BGMI refresh rate to 120 Hz..."
     set_gamecube_bgmi_hz 120
 
-    echo "[THERMAL 3/4] Enabling Gyro Prediction & Touch Rate settings..."
+    echo "[THERMAL 3/4] Enabling Gyro Prediction, VIP Thread & Touch Rate settings..."
     settings put system vivo_game_gyro_data_prediction 1 2>/dev/null
     settings put global game_memc_request_touch_rate 1 2>/dev/null
+    settings put global game_cube_vip_thread 1 2>/dev/null
+    settings put secure game_cube_temper_control 0 2>/dev/null
 
     echo "[THERMAL 4/4] Tuning VTS sysfs, Display Idle & Touch SPI3 IRQ 98..."
     set_check "VTS game_mode" /sys/class/vts/vivo_ts/status/game_mode 1
     set_check "VTS high_rate" /sys/class/vts/vivo_ts/ic_ops/high_rate 1
+    set_check "VTS game_state" /sys/class/vts/vivo_ts/ic_ops/game_state 1
     set_check "Touchscreen game_para_adjust" /sys/touchscreen/game_para_adjust 1
     if [ -f "$DISP_IDLE_NODE" ] && [ ! -f "$DISP_IDLE_BAK" ]; then
         cat "$DISP_IDLE_NODE" > "$DISP_IDLE_BAK" 2>/dev/null
@@ -63,13 +66,16 @@ reset_thermal() {
         set_gamecube_bgmi_hz 60
     fi
 
-    echo "[THERMAL RESET 3/4] Restoring Gyro Prediction & Touch Rate settings..."
+    echo "[THERMAL RESET 3/4] Restoring Gyro Prediction, VIP Thread & Touch Rate settings..."
     settings put system vivo_game_gyro_data_prediction 0 2>/dev/null
     settings put global game_memc_request_touch_rate 0 2>/dev/null
+    settings put global game_cube_vip_thread 0 2>/dev/null
+    settings put secure game_cube_temper_control 1 2>/dev/null
 
     echo "[THERMAL RESET 4/4] Restoring VTS sysfs, Display Idle & Touch IRQ 98..."
     echo 0 > /sys/class/vts/vivo_ts/status/game_mode 2>/dev/null
     echo 0 > /sys/class/vts/vivo_ts/ic_ops/high_rate 2>/dev/null
+    echo 0 > /sys/class/vts/vivo_ts/ic_ops/game_state 2>/dev/null
     echo 0 > /sys/touchscreen/game_para_adjust 2>/dev/null
     ORIG_IDLE=$(cat "$DISP_IDLE_BAK" 2>/dev/null || echo "34")
     rm -f "$DISP_IDLE_BAK" 2>/dev/null

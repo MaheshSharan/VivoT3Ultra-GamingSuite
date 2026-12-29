@@ -26,7 +26,7 @@ apply_perf() {
     chmod 444 /sys/devices/system/cpu/cpufreq/policy*/scaling_max_freq 2>/dev/null
 
     echo "[PERF 3/6] Suspending OEM throttling & reloading patched PowerHAL..."
-    pm disable-user --user 0 com.vivo.gamewatch 2>/dev/null
+    pm disable-user --user 0 com.vivo.sps 2>/dev/null
     killall -9 vendor.mediatek.hardware.mtkpower_applist-service.mediatek vendor.mediatek.hardware.mtkpower@1.0-service vendor.vivo.hardware.vperf@1.0-service 2>/dev/null
     stop fpsgo 2>/dev/null
     sleep 1
@@ -73,6 +73,8 @@ apply_perf() {
     set_check "DRAM min_freq" /sys/class/devfreq/mtk-dvfsrc-devfreq/min_freq 6400000000
     echo 0 > /sys/kernel/fpsgo/common/fpsgo_enable 2>/dev/null
     echo 0 > /sys/kernel/fpsgo/common/force_onoff 2>/dev/null
+    echo 0 > /sys/kernel/ged/hal/fw_idle 2>/dev/null
+    device_config put game android.os.adpf_prefer_power_efficiency false 2>/dev/null
     cmd thermalservice override-status 0 2>/dev/null
 
     echo "[PERF 6/6] Halting hardware thermal daemons..."
@@ -109,8 +111,8 @@ reset_perf() {
     chmod 444 /sys/devices/system/cpu/cpufreq/policy*/scaling_max_freq 2>/dev/null
     echo 0 > /sys/devices/system/cpu/cpu7/core_ctl/min_cpus 2>/dev/null
 
-    echo "[PERF RESET 3/4] Restoring GameWatch, PowerHAL, scheduler, VM, UFS & IRQs..."
-    pm enable com.vivo.gamewatch 2>/dev/null
+    echo "[PERF RESET 3/4] Restoring SPS, PowerHAL, scheduler, VM, UFS & IRQs..."
+    pm enable com.vivo.sps 2>/dev/null
     killall -9 vendor.mediatek.hardware.mtkpower_applist-service.mediatek vendor.mediatek.hardware.mtkpower@1.0-service vendor.vivo.hardware.vperf@1.0-service 2>/dev/null
 
     echo 0 > /dev/cpuctl/top-app/cpu.uclamp.min 2>/dev/null
@@ -144,6 +146,8 @@ reset_perf() {
     echo 0 > /proc/sys/net/ipv4/tcp_low_latency 2>/dev/null
 
     echo "[PERF RESET 4/4] Restoring GPU, DRAM & thermal daemons..."
+    device_config put game android.os.adpf_prefer_power_efficiency true 2>/dev/null
+    echo 1 > /sys/kernel/ged/hal/fw_idle 2>/dev/null
     cmd thermalservice reset 2>/dev/null
     echo 0 > /sys/module/ged/parameters/boost_gpu_enable 2>/dev/null
     echo 0 > /sys/module/ged/parameters/ged_smart_boost 2>/dev/null

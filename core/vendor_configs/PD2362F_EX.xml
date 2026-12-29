@@ -55,6 +55,22 @@
         com.android.camera;
     </set>
 
+    <set __name__="third_party_camera_blacklist_pkg"/>
+
+    <set __name__="third_party_camera_blacklist_activity">
+        com.ss.android.ugc.aweme.live.LiveBroadcastActivity;
+        com.tencent.mm.plugin.voip.ui.VideoActivity;
+        com.kuaishou.live.anchor.basic.activity.LivePushActivity;
+        com.kuaishou.live.anchor.basic.ui.LivePushActivity;
+        com.bilibili.bilibililive.ui.room.BlinkRoomActivityV2;
+        com.bilibili.studio.centerplus.ui.CenterPlusMainActivity;
+        com.whatsapp.voipcalling.VoipActivityV2;
+        com.whatsapp.calling.ui.VoipActivityV2;
+        com.whatsapp.voipcalling.VoipActivityV3;
+        com.instagram.rtc.activity.RtcCallActivity;
+        com.tencent.wemeet.sdk.meeting.inmeeting.InMeetingActivity;
+    </set>
+
     <group __id__="app_game_thermal_type">
         <elem __name__="com.tencent.tmgp.sgame"
             thermal_array="3,4,-1"/>
